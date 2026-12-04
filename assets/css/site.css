@@ -222,8 +222,14 @@ details.fold > summary {
     color: var(--accent); font-size: 13.5px; padding: 10px 0;
 }
 details.fold > summary::-webkit-details-marker { display: none; }
-details.fold > summary::before { content: "+"; font-family: var(--mono); width: 18px; height: 18px; display: grid; place-items: center; border: 1px solid var(--accent-line); border-radius: 4px; }
-details.fold[open] > summary::before { content: "\2212"; }
+/* The +/− is drawn with two bars rather than a font glyph, so it sits exactly in the middle. */
+details.fold > summary::before {
+    content: ""; flex: none; width: 18px; height: 18px; border: 1px solid var(--accent-line); border-radius: 4px;
+    background:
+        linear-gradient(currentColor, currentColor) center / 8px 2px no-repeat,
+        linear-gradient(currentColor, currentColor) center / 2px 8px no-repeat;
+}
+details.fold[open] > summary::before { background: linear-gradient(currentColor, currentColor) center / 8px 2px no-repeat; }
 details.fold > summary .opened, details.fold[open] > summary .closed { display: none; }
 details.fold[open] > summary .opened { display: inline; }
 .cards + details.fold > .cards { margin-top: 0; }
