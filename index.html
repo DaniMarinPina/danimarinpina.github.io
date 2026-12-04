@@ -1,1377 +1,891 @@
+
+
+
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Marín Pina</title>
-
-    <!--
-      - favicon
-    -->
-    <link rel="shortcut icon" href="./assets/images/photo.jpg" type="image/x-icon">
-
-    <!--
-      - custom css link
-    -->
-    <link rel="stylesheet" href="./assets/css/style.css">
-
-    <!--
-      - google font link
-    -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-    <!--    Google Verification (to appear in search results)-->
-    <meta name="google-site-verification" content="amg-GZGT6UG4S7jizFZJIzmEZ1cbIJjaqFUS43dx8Ps"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daniel Marín Pina · Computational astrophysicist</title>
+    <meta name="description" content="Daniel Marín Pina, DFG Postdoctoral Fellow at the Institute for Theoretical Astrophysics, Heidelberg University. Black hole dynamics in star clusters, dormant black holes in Gaia, and gravitational waves.">
+    <meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+    <script>
+        /* Apply a theme chosen with the toggle before the page paints; otherwise the system setting applies. */
+        try {
+            var t = localStorage.getItem('theme');
+            if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+    </script>
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Daniel Marín Pina">
+    <meta property="og:description" content="Computational astrophysicist · Heidelberg University">
+    <meta property="og:url" content="https://danimarinpina.github.io/">
+    <meta property="og:image" content="https://danimarinpina.github.io/assets/images/photo.jpg">
+    <meta name="google-site-verification" content="amg-GZGT6UG4S7jizFZJIzmEZ1cbIJjaqFUS43dx8Ps">
+    <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="./assets/fonts/plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./assets/css/site.css">
 </head>
-
 <body>
+<a class="skip" href="#content">Skip to content</a>
 
-<!--
-  - #MAIN
--->
+<div class="layout">
 
-<main>
+    <button class="theme-toggle" type="button" hidden>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+    </button>
 
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-        <div class="sidebar-info">
-
-            <figure class="avatar-box">
-                <img src="./assets/images/photo.jpg" alt="Daniel Marín Pina" width="80">
-            </figure>
-
-            <div class="info-content">
-                <h1 class="name" title="Daniel Marín Pina">Daniel <b>Marín Pina</b></h1>
-
-                <p class="title">Computational Astrophysicist</p>
+    <aside class="sidebar">
+        <div class="identity">
+            <img class="avatar" src="./assets/images/photo-avatar.jpg" alt="Portrait of Daniel Marín Pina" width="104" height="104">
+            <div>
+                <h1 class="name">Daniel<br>Marín Pina</h1>
+                <p class="role"><b>DFG Postdoctoral Fellow</b><br>Institute for Theoretical Astrophysics, Heidelberg University</p>
             </div>
-
-            <button class="info_more-btn" data-sidebar-btn>
-                <ion-icon class="sidebar-chevron" name="chevron-up"></ion-icon>
-            </button>
-
         </div>
 
-        <div class="sidebar-info_more">
+        <ul class="contacts">
+            <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <a href="mailto:daniel.marin@uni-heidelberg.de">daniel.marin@uni-heidelberg.de</a>
+            </li>
+            <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                Heidelberg, Germany
+            </li>
+            <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+                <span class="links">
+                    <a href="https://orcid.org/0000-0001-6482-1842" rel="noopener">ORCID</a> ·
+                    <a href="https://ui.adsabs.harvard.edu/search/fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&amp;fq_database=(database%3Aastronomy)&amp;q=%20author%3A%22mar%C3%ADn%20pina%2C%20daniel%22%20%20author_count%3A%5B0%20TO%2020%5D&amp;sort=date%20desc%2C%20bibcode%20desc&amp;p_=0" rel="noopener">NASA/ADS</a> ·
+                    <a href="https://www.youtube.com/@DanielMar%C3%ADnPina" rel="noopener">YouTube</a>
+                </span>
+            </li>
+        </ul>
 
-            <div class="separator"></div>
-
-            <ul class="contacts-list">
-
-                <li class="contact-item">
-
-                    <div class="icon-box">
-                        <ion-icon name="mail-outline"></ion-icon>
-                    </div>
-
-                    <div class="contact-info">
-                        <p class="contact-title">Email</p>
-
-                        <a href="mailto:daniel.marin@uni-heidelberg.de" class="contact-link" target="_blank"
-                           rel="noopener noreferrer">daniel.marin@uni-heidelberg.de</a>
-                    </div>
-
-                </li>
-
-                <!--                <li class="contact-item">-->
-
-                <!--                    <div class="icon-box">-->
-                <!--                        <ion-icon name="phone-portrait-outline"></ion-icon>-->
-                <!--                    </div>-->
-
-                <!--                    <div class="contact-info">-->
-                <!--                        <p class="contact-title">Phone</p>-->
-
-                <!--                        <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>-->
-                <!--                    </div>-->
-
-                <!--                </li>-->
-
-                <!--                <li class="contact-item">-->
-
-                <!--                    <div class="icon-box">-->
-                <!--                        <ion-icon name="calendar-outline"></ion-icon>-->
-                <!--                    </div>-->
-
-                <!--                    <div class="contact-info">-->
-                <!--                        <p class="contact-title">Birthday</p>-->
-
-                <!--                        <time datetime="1982-06-23">June 23, 1982</time>-->
-                <!--                    </div>-->
-
-                <!--                </li>-->
-
-                <li class="contact-item">
-
-                    <div class="icon-box">
-                        <ion-icon name="location-outline"></ion-icon>
-                    </div>
-
-                    <div class="contact-info">
-                        <p class="contact-title">Location</p>
-
-                        <address>Heidelberg University, Germany</address>
-                    </div>
-
-                </li>
-
-                <li class="contact-item">
-
-                    <div class="icon-box">
-                        <ion-icon name="document-text-outline"></ion-icon>
-                    </div>
-
-                    <div class="contact-info">
-                        <p class="contact-title">Curriculum Vitae</p>
-
-                        <a href="DanielMarinPina-CV.pdf" class="contact-link"
-                           target="_blank" rel="noopener noreferrer">
-                            <ion-icon class="inline-icon-align" name="download-outline"></ion-icon>
-                            Click to download</a>
-                    </div>
-
-                </li>
-
-            </ul>
-
-            <div class="separator"></div>
-
-            <ul class="social-list">
-
-                <li class="social-item">
-                    <a href="https://orcid.org/0000-0001-6482-1842" class="social-link" title="ORCID" target="_blank"
-                       rel="noopener noreferrer">
-                        <ion-icon src="./assets/images/logo-orcid.svg" title="ORCID"></ion-icon>
-                    </a>
-                </li>
-
-                <li class="social-item">
-                    <a href="https://ui.adsabs.harvard.edu/search/fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3Aastronomy)&q=%20author%3A%22mar%C3%ADn%20pina%2C%20daniel%22%20%20author_count%3A%5B0%20TO%2020%5D&sort=date%20desc%2C%20bibcode%20desc&p_=0"
-                       class="social-link" title="NASA/ADS" target="_blank" rel="noopener noreferrer">
-                        <ion-icon src="./assets/images/logo-ads.svg" title="NASA/ADS"></ion-icon>
-                    </a>
-                </li>
-
-                <li class="social-item">
-                    <a href="https://www.youtube.com/@DanielMar%C3%ADnPina" class="social-link" target="_blank"
-                       rel="noopener noreferrer">
-                        <ion-icon name="logo-youtube"></ion-icon>
-                    </a>
-                </li>
-
-            </ul>
-
-        </div>
-
-    </aside>
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-        <!--
-          - #NAVBAR
-        -->
-
-        <nav class="navbar">
-
-            <ul class="navbar-list">
-
-                <li class="navbar-item">
-                    <button class="navbar-link  active" data-pagelink="about" data-nav-link>About</button>
-                </li>
-
-                <li class="navbar-item">
-                    <button class="navbar-link" data-pagelink="workedu" data-nav-link>Career</button>
-                </li>
-
-                <li class="navbar-item">
-                    <button class="navbar-link" data-pagelink="scicar" data-nav-link>Scientific work</button>
-                </li>
-
-                <!--                <li class="navbar-item">-->
-                <!--                    <button class="navbar-link" data-nav-link>Blog</button>-->
-                <!--                </li>-->
-
-                <li class="navbar-item">
-                    <button class="navbar-link" data-pagelink="contact" data-nav-link>Contact</button>
-                </li>
-
-            </ul>
-
+        <nav class="nav" aria-label="Sections">
+            <a href="#about">About</a>
+            <a href="#publications">Publications <span>13</span></a>
+            <a href="#career">Career</a>
+            <a href="#talks">Talks &amp; posters <span>17</span></a>
+            <a href="#teaching">Teaching</a>
+            <a href="#awards">Awards &amp; grants</a>
+            <a href="#service">Service &amp; skills</a>
+            <a href="#outreach">Outreach <span>20</span></a>
+            <a href="#meetings">Conferences</a>
         </nav>
 
+        <a class="cv-button" href="DanielMarinPina-CV.pdf">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+            Download CV (PDF)
+        </a>
+    </aside>
 
-        <!--
-          - #ABOUT
-        -->
+    <main id="content">
 
-        <article class="about  active" data-page="about">
+        <section id="about">
+            <h2>About</h2>
+            <p class="lead">I am a theoretical astrophysicist based in the University of Heidelberg, Germany. My main interest is in stellar and black hole dynamics in star clusters, and the formation of dormant star-black hole binaries and gravitational waves from binary black hole mergers. My goal for the next years is to develop models for the population of these dormant star-black hole binaries, in preparation for the next <em>Gaia</em> data release and results from other massive surveys. Furthermore, I want to keep working on modelling the dynamical formation of binary black hole mergers in star clusters. This will help us understand the production of eccentric gravitational waves and the seeding and growth of intermediate-mass black holes.</p>
+            <ul class="topics">
+                <li><b>Cluster dynamics</b><span>Internal dynamics of star clusters</span></li>
+                <li><b>Dormant black holes</b><span>Star–black hole binaries in <i>Gaia</i></span></li>
+                <li><b>Gravitational waves</b><span>Eccentric binary black hole mergers</span></li>
+                <li><b>N-body methods</b><span>High-performance cluster simulations</span></li>
+            </ul>
+        </section>
 
-            <header>
-                <h2 class="h2 article-title">About me</h2>
-            </header>
-
-            <section class="about-text">
-                <p>
-                    I am a theoretical astrophysicist based in the University of Heidelberg, Germany. My main interest is in stellar and black hole dynamics in star clusters, and the formation of dormant star-black hole binaries and gravitational waves from binary black hole mergers. My goal for the next years is to develop models for the population of these dormant star-black hole binaries, in preparation for the next <em class="italic">Gaia</em> data release and results from other massive surveys. Furthermore, I want to keep working on modelling the dynamical formation of binary black hole mergers in star clusters. This will help us understand the production of eccentric gravitational waves and the seeding and growth of intermediate-mass black holes.
-                </p>
-            </section>
-
-
-            <!--
-              - service
-            -->
-
-            <section class="service">
-
-                <h3 class="h3 service-title">What I'm doing</h3>
-
-                <ul class="service-list">
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <ion-icon name="sparkles-outline"></ion-icon>
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">Cluster dynamics</h4>
-
-                            <p class="service-item-text">
-                                Simulating the internal dynamics of star clusters.
-                            </p>
-                        </div>
-                    </li>
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <ion-icon name="terminal-outline"></ion-icon>
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">High performance computing</h4>
-
-                            <p class="service-item-text">
-                                Development of numerical methods to simulate stellar and cluster evolutions.
-                            </p>
-                        </div>
-                    </li>
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <ion-icon name="telescope-outline"></ion-icon>
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">Star-black hole binaries</h4>
-
-                            <p class="service-item-text">
-                                Formation of dormant star-black hole binaries.
-                            </p>
-                        </div>
-                    </li>
-
-                    <li class="service-item">
-                        <div class="service-icon-box">
-                            <ion-icon src="./assets/images/gw.svg" title="GW"></ion-icon>
-                        </div>
-                        <div class="service-content-box">
-                            <h4 class="h4 service-item-title">Binary black hole mergers</h4>
-
-                            <p class="service-item-text">
-                                Gravitational waves from binary black hole mergers.
-                            </p>
-                        </div>
-                    </li>
-
-                </ul>
-
-            </section>
-
-        </article>
-
-
-        <!--
-          - #RESUME
-        -->
-
-        <article class="resume" data-page="workedu">
-
-            <header>
-                <h2 class="h2 article-title">Career</h2>
-            </header>
-
-            <section class="timeline">
-                <div class="title-wrapper">
-                    <div class="icon-box">
-                        <ion-icon name="briefcase-outline"></ion-icon>
+        <section id="publications">
+            <h2>Publications <small>13 short-author · 44 collaboration</small></h2>
+                        <ol class="cards">
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://arxiv.org/abs/2610.18601" rel="noopener">Dynamical formation of dormant black holes: Predictions for Gaia DR4</a></h3>
+                        <p class="meta"><strong>D. Marín Pina</strong>, M. Mapelli, G. Iorio, et al. · <span class="venue">Submitted to A&amp;A</span></p>
+                        <p class="chips">
+<a class="chip" href="https://arxiv.org/abs/2610.18601" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2026arXiv261018601M" rel="noopener">ADS</a><span class="chip badge">first author</span>                        </p>
                     </div>
-                    <h3 class="h3">Work experience</h3>
-                </div>
-
-                <ol class="timeline-list">
-                    
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">DFG Postdoctoral Fellow</h4>
-                        <span>Institute for Theoretical Astrophysics, University of Heidelberg</span>
-                        <p class="timeline-text">
-                            <strong>Heidelberg, Germany</strong> (2025 - 2028 [ongoing])<br>
-                        </p>
-                    </li>
-                    
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">FPI Predoctoral Fellow</h4>
-                        <span>Institute of Cosmos Sciences, University of Barcelona</span>
-                        <p class="timeline-text">
-                            <strong>Barcelona, Spain</strong> (2021 - 2025)<br>
-                        </p>
-                    </li>
-                    
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title"><em class="italic">Gaia</em> DPAC Postgraduate Researcher</h4>
-                        <span>Technological Unit, Institute of Cosmos Sciences, University of Barcelona</span>
-                        <p class="timeline-text">
-                            <strong>Barcelona, Spain</strong> (2019 - 2021)<br>
-                        </p>
-                    </li>
-                    
-                </ol>
-            </section>
-
-            <section class="timeline">
-                <div class="title-wrapper">
-                    <div class="icon-box">
-                        <ion-icon name="school-outline"></ion-icon>
+                    <span class="year">2026</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://arxiv.org/abs/2609.10955" rel="noopener">Fast Dynamical Modelling of Milky Way Globular Clusters – II. Impacts of Black Hole Prescriptions</a></h3>
+                        <p class="meta">N. Dickson, V. Hénault-Brunet, F. Fronimos Pouliasis, …, <strong>D. Marín Pina</strong>, et al. · <span class="venue">Submitted to ApJ</span></p>
+                        <p class="chips">
+<a class="chip" href="https://arxiv.org/abs/2609.10955" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2026arXiv260910955D" rel="noopener">ADS</a>                        </p>
                     </div>
-                    <h3 class="h3">Education</h3>
-                </div>
-
-                <ol class="timeline-list">
-                    <li class="timeline-item">
-                        <a href="https://www.tdx.cat/bitstream/handle/10803/696473/DMP_PhD_THESIS.pdf"
-                           class="inherit-link" target="_blank"
-                           rel="noopener noreferrer">
-                            <h4 class="h4 timeline-item-title">PhD Cum Laude in Astronomy and Astrophysics</h4>
-                            <span>Institute of Cosmos Sciences, University of Barcelona</span>
-                            <p class="timeline-text">
-                                <strong>Barcelona, Spain</strong> (2021 - 2025)<br>
-                                &bull; Thesis title: "Black hole dynamics in star clusters: Eccentric mergers and
-                                star-black
-                                hole binaries"<br>
-                                &bull; Grade: Excellent Cum Laude (maximum possible grade)<br>
-                                &bull; Advisor: Prof. Mark Gieles<br>
-                            </p>
-                        </a>
-                    </li>
-
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Master in Astrophysics, Particle Physics and Cosmology</h4>
-                        <span>University of Barcelona</span>
-                        <p class="timeline-text">
-                            <strong>Barcelona, Spain</strong> (2019 - 2020)<br>
-
-                            &bull; Master's thesis title: "Event horizon in a compact binary coalescence"<br>
-                            &bull; Advisor: Prof. Roberto Emparan<br>
-
-                        </p>
-                    </li>
-
-                    <li class="timeline-item">
-                        <h4 class="h4 timeline-item-title">Bachelor in Physics</h4>
-                        <span>University of Barcelona</span>
-                        <span>NTNU Norwegian University of Science and Technology (2018)</span>
-                        <p class="timeline-text">
-                            <strong>Barcelona, Spain</strong> (2015 - 2019)
-                        </p>
-                    </li>
+                    <span class="year">2026</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1051/0004-6361/202658956" rel="noopener">clusterBHBdynamics: A fast code for the evolution of tidally limited star clusters and their binary-black-hole mergers</a></h3>
+                        <p class="meta">F. Fronimos Pouliasis, N. Dickson, <strong>D. Marín Pina</strong>, et al. · <span class="venue">A&amp;A, 713, A111</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1051/0004-6361/202658956" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2605.28088" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2026A&amp;A...713A.111F" rel="noopener">ADS</a>                        </p>
+                    </div>
+                    <span class="year">2026</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1051/0004-6361/202660419" rel="noopener">The role of accretion efficiency, natal kicks, and angular momentum transport in the formation of the Gaia black holes</a></h3>
+                        <p class="meta">M. Mapelli, C. Sgalletta, J. Müller-Horn, …, <strong>D. Marín Pina</strong>, et al. · <span class="venue">A&amp;A, 713, A58</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1051/0004-6361/202660419" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2604.12839" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2026A&amp;A...713A..58M" rel="noopener">ADS</a>                        </p>
+                    </div>
+                    <span class="year">2026</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1051/0004-6361/202660620" rel="noopener">N-body modelling of the ED-2 stream progenitor shows Gaia BH3's formation involved dynamical interactions</a></h3>
+                        <p class="meta"><strong>D. Marín Pina</strong>, M. Gieles, S. Rastello, et al. · <span class="venue">A&amp;A, 712, A161</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1051/0004-6361/202660620" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2604.24874" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2026A&amp;A...712A.161M" rel="noopener">ADS</a><span class="chip badge">first author</span>                        </p>
+                    </div>
+                    <span class="year">2026</span>
+                </li>
+            </ol>
+            <details class="fold">
+                <summary><span class="closed">Show 8 earlier publications</span><span class="opened">Hide earlier publications</span></summary>
+                <ol class="cards">
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://arxiv.org/abs/2604.09773" rel="noopener">Repopulating the pair-instability mass gap without sustained growth to massive IMBHs: the case of 47 Tuc</a></h3>
+                        <p class="meta">D. Chattopadhyay, <strong>D. Marín Pina</strong>, M. Gieles, et al. · <span class="venue">Submitted to MNRAS</span></p>
+                        <p class="chips">
+<a class="chip" href="https://arxiv.org/abs/2604.09773" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2026arXiv260409773C" rel="noopener">ADS</a>                        </p>
+                    </div>
+                    <span class="year">2026</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1017/S1743921325105061" rel="noopener">The formation of Gaia BH3</a></h3>
+                        <p class="meta"><strong>D. Marín Pina</strong>, M. Gieles, S. Rastello, et al. · <span class="venue">IAU Symposium, 21, 250–254</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1017/S1743921325105061" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2510.07021" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2026IAUS..398..250M" rel="noopener">ADS</a><span class="chip badge">first author</span>                        </p>
+                    </div>
+                    <span class="year">2025</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1051/0004-6361/202453531" rel="noopener">Interactions among binary black holes in star clusters: Eccentric gravitational wave captures and triple formation</a></h3>
+                        <p class="meta"><strong>D. Marín Pina</strong>, M. Gieles, T. Andrade, et al. · <span class="venue">A&amp;A, 698, A229</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1051/0004-6361/202453531" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2501.02907" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2025A&amp;A...698A.229M" rel="noopener">ADS</a><span class="chip badge">first author</span>                        </p>
+                    </div>
+                    <span class="year">2025</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1051/0004-6361/202450890" rel="noopener">Binary-single interactions with different mass ratios: Implications for gravitational waves from globular clusters</a></h3>
+                        <p class="meta">B. Rando Forastier, <strong>D. Marín Pina</strong>, M. Gieles, et al. · <span class="venue">A&amp;A, 697, A118</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1051/0004-6361/202450890" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2405.16999" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2025A&amp;A...697A.118R" rel="noopener">ADS</a>                        </p>
+                    </div>
+                    <span class="year">2025</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1051/0004-6361/202450460" rel="noopener">Dynamical formation of Gaia BH3 in the progenitor globular cluster of the ED-2 stream</a></h3>
+                        <p class="meta"><strong>D. Marín Pina</strong>, S. Rastello, M. Gieles, et al. · <span class="venue">A&amp;A, 688, L2</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1051/0004-6361/202450460" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2404.13036" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2024A&amp;A...688L...2M" rel="noopener">ADS</a><span class="chip badge">first author</span>                        </p>
+                    </div>
+                    <span class="year">2024</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1093/mnras/stad3777" rel="noopener">Demographics of three-body binary black holes in star clusters: implications for gravitational waves</a></h3>
+                        <p class="meta"><strong>D. Marín Pina</strong>, M. Gieles · <span class="venue">MNRAS, 527, 8369–8381</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1093/mnras/stad3777" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2308.10318" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.8369M" rel="noopener">ADS</a><span class="chip badge">first author</span>                        </p>
+                    </div>
+                    <span class="year">2024</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1103/PhysRevD.106.084012" rel="noopener">Event horizon of a charged black hole binary merger</a></h3>
+                        <p class="meta"><strong>D. Marín Pina</strong>, M. Orselli, D. Pica · <span class="venue">Phys. Rev. D, 106, 084012</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1103/PhysRevD.106.084012" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2204.08841" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2022PhRvD.106h4012M" rel="noopener">ADS</a><span class="chip badge">first author</span>                        </p>
+                    </div>
+                    <span class="year">2022</span>
+                </li>
+                <li class="card">
+                    <div>
+                        <h3 class="card-title"><a href="https://doi.org/10.1103/PhysRevD.102.024009" rel="noopener">Precursory collapse in neutron star-black hole mergers</a></h3>
+                        <p class="meta">R. Emparan, <strong>D. Marín Pina</strong> · <span class="venue">Phys. Rev. D, 102, 024009</span></p>
+                        <p class="chips">
+<a class="chip" href="https://doi.org/10.1103/PhysRevD.102.024009" rel="noopener">DOI</a><a class="chip" href="https://arxiv.org/abs/2004.08143" rel="noopener">arXiv</a><a class="chip" href="https://ui.adsabs.harvard.edu/abs/2020PhRvD.102b4009E" rel="noopener">ADS</a>                        </p>
+                    </div>
+                    <span class="year">2020</span>
+                </li>
                 </ol>
-            </section>
+            </details>
 
-        </article>
-
-
-        <!--
-          - #PORTFOLIO
-        -->
-
-        <article class="portfolio" data-page="scicar">
-
-            <header>
-                <h2 class="h2 article-title">Scientific work</h2>
-            </header>
-
-            <section class="projects">
-
-                <ul class="filter-list">
-
-                    <li class="filter-item">
-                        <button class="active" data-filter-btn>All</button>
-                    </li>
-
-                    <li class="filter-item">
-                        <button data-filter-btn>Papers</button>
-                    </li>
-
-                    <li class="filter-item">
-                        <button data-filter-btn>Awards and honors</button>
-                    </li>
-
-                    <li class="filter-item">
-                        <button data-filter-btn>Teaching and advising</button>
-                    </li>
-
-                    <li class="filter-item">
-                        <button data-filter-btn>Talks</button>
-                    </li>
-
-                    <li class="filter-item">
-                        <button data-filter-btn>Outreach</button>
-                    </li>
-
-                    <li class="filter-item">
-                        <button data-filter-btn>Conferences</button>
-                    </li>
-
-                    <li class="filter-item">
-                        <button data-filter-btn>Schools</button>
-                    </li>
-
-                    <!--                    <li class="filter-item">-->
-                    <!--                        <button data-filter-btn>Other</button>-->
-                    <!--                    </li>-->
-
-                </ul>
-
-                <div class="filter-select-box">
-
-                    <button class="filter-select" data-select>
-
-                        <div class="select-value" data-selecct-value>Select category</div>
-
-                        <div class="select-icon">
-                            <ion-icon name="chevron-down"></ion-icon>
-                        </div>
-
-                    </button>
-
-                    <ul class="select-list">
-
-                        <li class="select-item">
-                            <button data-select-item>All</button>
-                        </li>
-
-                        <li class="select-item">
-                            <button data-select-item>Papers</button>
-                        </li>
-
-                        <li class="select-item">
-                            <button data-select-item>Awards and honors</button>
-                        </li>
-
-                        <li class="select-item">
-                            <button data-select-item>Teaching and advising</button>
-                        </li>
-
-                        <li class="select-item">
-                            <button data-select-item>Talks</button>
-                        </li>
-
-                        <li class="select-item">
-                            <button data-select-item>Outreach</button>
-                        </li>
-
-                        <li class="select-item">
-                            <button data-select-item>Conferences</button>
-                        </li>
-
-                        <li class="select-item">
-                            <button data-select-item>Schools</button>
-                        </li>
-
-                        <li class="select-item">
-                            <button data-select-item>Other</button>
-                        </li>
-
-                    </ul>
-
-                </div>
-
-                <ul class="project-list">
-                    <li class="project-item  active" data-filter-item data-category="papers">
-                        <section class="timeline">
-                            <div class="title-wrapper">
-                                <div class="icon-box">
-                                    <ion-icon name="document-text-outline"></ion-icon>
-                                </div>
-                                <h3 class="h3">Papers</h3>
-                            </div>
-
-                            <ol class="timeline-list">
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/arXiv.2610.18601" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Dynamical formation of dormant black holes: Predictions for Gaia DR4</h4>
-                                        <span><strong>Daniel</strong> <strong>Marín Pina</strong>, Michela Mapelli, Giuliano Iorio, et al.</span>
-                                        <p class="timeline-text">
-
-                                            arXiv (2026)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.48550/arXiv.2609.10955" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Fast Dynamical Modelling of Milky Way Globular Clusters &mdash; II. Impacts of Black Hole Prescriptions</h4>
-                                        <span>Nolan Dickson, Vincent Hénault-Brunet, Fotios Fronimos Pouliasis, et al.</span>
-                                        <p class="timeline-text">
-
-                                            arXiv (2026)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1051/0004-6361/202660620" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">N-body modelling of the ED-2 stream progenitor shows Gaia BH3's formation involved dynamical interactions</h4>
-                                        <span><strong>Daniel</strong> <strong>Marín Pina</strong>, Mark Gieles, Sara Rastello, et al.</span>
-                                        <p class="timeline-text">
-
-                                            Astronomy and Astrophysics (2026)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1051/0004-6361/202658956" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">clusterBHBdynamics: A fast code for the evolution of tidally limited star clusters and their binary-black-hole mergers</h4>
-                                        <span>Fotios Fronimos Pouliasis, Nolan Dickson, <strong>Daniel</strong> <strong>Marín Pina</strong>, et al.</span>
-                                        <p class="timeline-text">
-
-                                            Astronomy and Astrophysics (2026)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1051/0004-6361/202660419" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">The role of accretion efficiency, natal kicks, and angular momentum transport in the formation of the Gaia black holes</h4>
-                                        <span>Michela Mapelli, Cecilia Sgalletta, Johanna Müller-Horn, et al.</span>
-                                        <p class="timeline-text">
-
-                                            Astronomy and Astrophysics (2026)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.48550/arXiv.2604.09773" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Repopulating the pair-instability mass gap without sustained growth to massive IMBHs: the case of 47 Tuc</h4>
-                                        <span>Debatri Chattopadhyay, <strong>Daniel</strong> <strong>Marín Pina</strong>, Mark Gieles, et al.</span>
-                                        <p class="timeline-text">
-
-                                            arXiv (2026)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1017/S1743921325105061" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">The formation of Gaia BH3</h4>
-                                        <span><strong>Daniel</strong> <strong>Marín Pina</strong>, Mark Gieles, Sara Rastello, et al.</span>
-                                        <p class="timeline-text">
-
-                                            IAU Symposium (2025)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1051/0004-6361/202453531" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Interactions among binary black holes in star clusters: Eccentric gravitational wave captures and triple formation</h4>
-                                        <span><strong>Daniel</strong> <strong>Marín Pina</strong>, Mark Gieles, Tomas Andrade, et al.</span>
-                                        <p class="timeline-text">
-
-                                            Astronomy and Astrophysics (2025)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1051/0004-6361/202450890" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Binary-single interactions with different mass ratios: Implications for gravitational waves from globular clusters</h4>
-                                        <span>Bruno Rando Forastier, <strong>Daniel</strong> <strong>Marín Pina</strong>, Mark Gieles, et al.</span>
-                                        <p class="timeline-text">
-
-                                            Astronomy and Astrophysics (2025)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1051/0004-6361/202450460" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Dynamical formation of Gaia BH3 in the progenitor globular cluster of the ED-2 stream</h4>
-                                        <span><strong>Daniel</strong> <strong>Marín Pina</strong>, Sara Rastello, Mark Gieles, et al.</span>
-                                        <p class="timeline-text">
-
-                                            Astronomy and Astrophysics (2024)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1093/mnras/stad3777" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Demographics of three-body binary black holes in star clusters: implications for gravitational waves</h4>
-                                        <span><strong>Daniel</strong> <strong>Marín Pina</strong>, Mark Gieles</span>
-                                        <p class="timeline-text">
-
-                                            Monthly Notices of the RAS (2024)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1103/PhysRevD.106.084012" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Event horizon of a charged black hole binary merger</h4>
-                                        <span><strong>Daniel</strong> <strong>Marín Pina</strong>, Marta Orselli, Daniele Pica</span>
-                                        <p class="timeline-text">
-
-                                            Physical Review D (2022)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <a href="https://dx.doi.org/10.1103/PhysRevD.102.024009" class="inherit-link" target="_blank"
-                                       rel="noopener noreferrer">
-                                        <h4 class="h4 timeline-item-title">Precursory collapse in neutron star-black hole mergers</h4>
-                                        <span>Roberto Emparan, <strong>Daniel</strong> <strong>Marín Pina</strong></span>
-                                        <p class="timeline-text">
-
-                                            Physical Review D (2020)
-
-                                        </p>
-                                    </a>
-                                </li>
-                                
-                                <button class="show-all-btn" data-toggle-timeline>
-                                    <ion-icon class="inline-icon" name="chevron-down-outline"></ion-icon>
-                                    Show all
-                                </button>
-                            </ol>
-                        </section>
-                    </li>
-
-                    <li class="project-item active" data-filter-item data-category="awards and honors">
-                        <section class="timeline">
-                            <div class="title-wrapper">
-                                <div class="icon-box">
-                                    <ion-icon name="trophy-outline"></ion-icon>
-                                </div>
-                                <h3 class="h3">Awards and honors</h3>
-                            </div>
-
-                            <ol class="timeline-list">
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">PhD Thesis Cum Laude</h4>
-                                    <span>Black hole dynamics in star clusters: Eccentric mergers and star-black hole binaries</span>
-                                    <p class="timeline-text">
-                                        University of Barcelona (2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Best Poster Presentation</h4>
-                                    <span>Two in a million: The interplay between binaries and star clusters</span>
-                                    <p class="timeline-text">
-                                        ESO Garching, Germany (2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Best Master's Thesis</h4>
-                                    <span>Event horizon in a compact binary coalescence</span>
-                                    <p class="timeline-text">
-                                        University of Barcelona (2020)
-                                    </p>
-                                </li>
-                                
-                                <button class="show-all-btn" data-toggle-timeline>
-                                    <ion-icon class="inline-icon" name="chevron-down-outline"></ion-icon>
-                                    Show all
-                                </button>
-                            </ol>
-                        </section>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="teaching and advising">
-                        <section class="timeline">
-                            <div class="title-wrapper">
-                                <div class="icon-box">
-                                    <ion-icon name="book-outline"></ion-icon>
-                                </div>
-                                <h3 class="h3">Teaching and advising</h3>
-                            </div>
-
-                            <ol class="timeline-list">
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Coadvising Master student Bruno Rando Forastier</h4>
-                                    <!--                                    <span>2023-2024</span>-->
-                                    <p class="timeline-text">
-                                        Universitat de Barcelona (Barcelona, Spain; 2023-2024)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Coadvising Bachelor student Clàudia Garcia Diago</h4>
-                                    <!--                                    <span>2024-2025</span>-->
-                                    <p class="timeline-text">
-                                        Universitat de Barcelona (Barcelona, Spain; 2024-2025)
-                                    </p>
-                                </li>
-                                
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Algebra and lineal geometry</h4>
-                                    <p class="timeline-text">
-                                        <strong>Teaching assistant (12h)</strong><br>
-                                        Universitat de Barcelona (Barcelona, Spain; 2024-2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Algebra and lineal geometry</h4>
-                                    <p class="timeline-text">
-                                        <strong>Teaching assistant (12h)</strong><br>
-                                        Universitat de Barcelona (Barcelona, Spain; 2023-2024)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Algebra and lineal geometry</h4>
-                                    <p class="timeline-text">
-                                        <strong>Teaching assistant (30h)</strong><br>
-                                        Universitat de Barcelona (Barcelona, Spain; 2022-2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Calculus I</h4>
-                                    <p class="timeline-text">
-                                        <strong>Teaching assistant (15h)</strong><br>
-                                        Universitat de Barcelona (Barcelona, Spain; 2021-2022)
-                                    </p>
-                                </li>
-                                
-                                <button class="show-all-btn" data-toggle-timeline>
-                                    <ion-icon class="inline-icon" name="chevron-down-outline"></ion-icon>
-                                    Show all
-                                </button>
-                            </ol>
-                        </section>
-                    </li>
-
-
-                    <li class="project-item  active" data-filter-item data-category="talks">
-                        <section class="timeline">
-                            <div class="title-wrapper">
-                                <div class="icon-box">
-                                    <ion-icon name="chatbox-ellipses-outline"></ion-icon>
-                                </div>
-                                <h3 class="h3">Talks</h3>
-                            </div>
-
-                            <ol class="timeline-list">
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Invited colloquium: "Black holes in star clusters: Gravitational waves, dormant binaries, and black hole growth"</h4>
-                                    <span>Department of Physics and Astronomy Colloquium</span>
-                                    <p class="timeline-text">
-                                        Texas Technical University (Lubbock, Texas, USA; October 20, 2026)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "Bridging binary stellar evolution and cluster dynamics: modelling the formation of Gaia BHs with PeTar + SEVN"</h4>
-                                    <span>MODEST 26: Modelling and Observing Dense Star Clusters</span>
-                                    <p class="timeline-text">
-                                        ICISE (Quy Nhon, Vietnam; August 20, 2026)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Invited seminar: "The dynamical origin of Gaia BH3"</h4>
-                                    <span>MPIA Galaxy Coffee</span>
-                                    <p class="timeline-text">
-                                        Max Planck Institute for Astronomy (Heidelberg, Germany; December 11, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "The formation of Gaia BH3"</h4>
-                                    <span>The Lifecycle of Stellar Black Holes</span>
-                                    <p class="timeline-text">
-                                        Kavli Institute for Theoretical Physics (Santa Barbara, USA; November 18, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Seminar: "The dynamical origin of Gaia BH3"</h4>
-                                    <span>STRAND Theory Meeting</span>
-                                    <p class="timeline-text">
-                                        University of California San Diego (San Diego, USA (online due to transportation issues); December 6, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "The dynamical origin of Gaia BH3"</h4>
-                                    <span>IAU Symposium 398/MODEST-25: Compact Stars and Binaries in Dense Star Clusters</span>
-                                    <p class="timeline-text">
-                                        Seoul National University (Seoul, South Korea; June 15–20, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "The dynamical origin of Gaia BH3"</h4>
-                                    <span>MODEST-25SPZ: Advanced Simulations and Modeling in Astrophysics</span>
-                                    <p class="timeline-text">
-                                        Academiehuis Zwolle (Zwolle, the Netherlands; May 19–23, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Invited seminar: "Interactions among binary black holes in star clusters"</h4>
-                                    <span>Cardiff Astro Seminar series</span>
-                                    <p class="timeline-text">
-                                        Cardiff University (Cardiff, United Kingdom; January 22, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "BBH-BBH interactions: eccentric gravitational wave captures and triple formation"</h4>
-                                    <span>New ideas on the origin of black hole mergers</span>
-                                    <p class="timeline-text">
-                                        Niels Bohr International Academy (Copenhagen, Denmark; August 12–16, 2024)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "Where do gravitational waves with non-negligible eccentricity come from?"</h4>
-                                    <span>Cross-Collserola PhD Meeting in Astrophysics, Cosmology and Particles 2023</span>
-                                    <p class="timeline-text">
-                                        Institute of Cosmos Sciences (Barcelona, Spain; October 6, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "Dynamical BBH formation and disruption: Implications for gravitational waves"</h4>
-                                    <span>MODEST-23: Star clusters in the post-pandemic era</span>
-                                    <p class="timeline-text">
-                                        Northwestern University, CIERA (Evanston, USA; August 28-September 1, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "The demographics of dynamically-formed BBHs in star clusters"</h4>
-                                    <span>Nordic Winter School on Gravitational Astrophysics</span>
-                                    <p class="timeline-text">
-                                        Niels Bohr International Academy (Skeikampen, Norway; January 29-February 3, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Contributed talk: "Black hole mergers from star clusters"</h4>
-                                    <span>IEEC Forum</span>
-                                    <p class="timeline-text">
-                                        Institute of Space Studies of Catalonia (Barcelona, Spain; June 2, 2022)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Invited talk: "Black hole mergers from star clusters"</h4>
-                                    <span>ICCUB Winter Meeting</span>
-                                    <p class="timeline-text">
-                                        Institute of Cosmos Sciences (Barcelona, Spain; February 7-8, 2022)
-                                    </p>
-                                </li>
-                                
-                                <button class="show-all-btn" data-toggle-timeline>
-                                    <ion-icon class="inline-icon" name="chevron-down-outline"></ion-icon>
-                                    Show all
-                                </button>
-                            </ol>
-
-                        </section>
-                    </li>
-
-
-                    <li class="project-item  active" data-filter-item data-category="outreach">
-                        <section class="timeline">
-                            <div class="title-wrapper">
-                                <div class="icon-box">
-                                    <ion-icon name="mic-outline"></ion-icon>
-                                </div>
-                                <h3 class="h3">Outreach</h3>
-                            </div>
-
-                            <ol class="timeline-list">
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Most detailed Milky Way map yet reveals hidden black holes and host of new planets</h4>
-                                    <span>Contributed to a press release for Nature</span>
-                                    <p class="timeline-text">
-                                        Nature (Online; December 2, 2026)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">A dance of stars and black holes</h4>
-                                    <span>Outreach activity for girls</span>
-                                    <p class="timeline-text">
-                                        Girl's day &mdash; Heidelberg Universität (Heidelberg, Germany; April 23, 2026)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Espectrografia de forats negres i validacions de relativitat general amb GW250114</h4>
-                                    <span>LVK Outreach translation (to Catalan)</span>
-                                    <p class="timeline-text">
-                                        LVK Collaboration (Online; September 9, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Passeig virtual per la galàxia</h4>
-                                    <span>Outreach activity for kids</span>
-                                    <p class="timeline-text">
-                                        Centre cívic Vil·la Urània (Barcelona, Spain; May 26, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Passeig virtual per la galàxia</h4>
-                                    <span>Outreach activity for kids</span>
-                                    <p class="timeline-text">
-                                        Centre cívic Vil·la Urània (Barcelona, Spain; May 14, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Interview #MotorDeLaRecerca</h4>
-                                    <span>Instagram interview</span>
-                                    <p class="timeline-text">
-                                        @ubdivulga (Barcelona, Spain; April 29, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Universitat de l'Experiència &mdash; L'Univers com un tot: L'univers en contínua expansió I, II, III</h4>
-                                    <span>Outreach lecture series for senior citizens (6h)</span>
-                                    <p class="timeline-text">
-                                        Universitat de Barcelona (Barcelona, Spain; April 1, 8 and 22, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Telenotícies - Gran alineament dels planetes</h4>
-                                    <span>TV interview</span>
-                                    <p class="timeline-text">
-                                        TV3 - National Catalan TV (Barcelona, Spain; February 28, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Universitat de l'Experiència &mdash; L'Univers com un tot: L'univers en contínua expansió I, II, III</h4>
-                                    <span>Outreach lecture series for senior citizens (6h)</span>
-                                    <p class="timeline-text">
-                                        Universitat de Barcelona (Barcelona, Spain; April 2, 16 and 18, 2024)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Experiments de Física 2024</h4>
-                                    <span>Outreach lecture for high school students (8h)</span>
-                                    <p class="timeline-text">
-                                        Universitat de Barcelona (Barcelona, Spain; January 23 and 31, 2024)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">L’Univers és ple de colors: l’astrofísica a través de múltiples mirades</h4>
-                                    <span>Outreach lecture series</span>
-                                    <p class="timeline-text">
-                                        Biblioteca Gabriel García Márquez (Barcelona, Spain; September 26, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Il·luminem els forats negres: iniciació a l'astrofísica i la gravitació</h4>
-                                    <span>Outreach lecture series (12h)</span>
-                                    <p class="timeline-text">
-                                        Centre Cívic Casa Golferichs (Barcelona, Spain; April 27-June 29, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Constel·lacions en 3D</h4>
-                                    <span>Outreach activity for kids</span>
-                                    <p class="timeline-text">
-                                        Biblioteca Municipal de Bellavista (Les Franqueses del Vallès, Spain; February 4, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Forats negres amb Dani Marín</h4>
-                                    <span>Radio interview</span>
-                                    <p class="timeline-text">
-                                        La Caravana de Ràdio Estel (Barcelona, Spain; February 1, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Experiments de Física 2023</h4>
-                                    <span>Outreach lecture for high school students (8h)</span>
-                                    <p class="timeline-text">
-                                        Universitat de Barcelona (Barcelona, Spain; January 23 and 25, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Apadrina un doctorand Roast Battle (Encontres tercer cicle)</h4>
-                                    <span>Outreach lecture for undergraduate students</span>
-                                    <p class="timeline-text">
-                                        Universitat de Barcelona (Barcelona, Spain; November 15, 2022)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Constel·lacions en 3D</h4>
-                                    <span>Outreach activity for kids</span>
-                                    <p class="timeline-text">
-                                        15a festa de la ciència (Barcelona, Spain; May 29, 2022)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Il·luminem els forats negres: iniciació a l'astrofísica i la gravitació</h4>
-                                    <span>Outreach lecture series (12h)</span>
-                                    <p class="timeline-text">
-                                        Centre Cívic Casa Golferichs (Barcelona, Spain; April 28-June 16, 2022)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Mirem la lluna des de la plaça de la palmera</h4>
-                                    <span>Astronomical observation</span>
-                                    <p class="timeline-text">
-                                        Pla d’Acció Comunitària de la Verneda i la Pau – Associació ÀGORA, Institut de Ciències del Cosmos de la Universitat de Barcelona (Barcelona, Spain; June 10, 2022)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Desenvolupament de la carrera professional</h4>
-                                    <span>Round table</span>
-                                    <p class="timeline-text">
-                                        IEEC Forum 2022 (Barcelona, Spain; June 2, 2022)
-                                    </p>
-                                </li>
-                                
-                                <button class="show-all-btn" data-toggle-timeline>
-                                    <ion-icon class="inline-icon" name="chevron-down-outline"></ion-icon>
-                                    Show all
-                                </button>
-                            </ol>
-                        </section>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="conferences">
-                        <section class="timeline">
-                            <div class="title-wrapper">
-                                <div class="icon-box">
-                                    <ion-icon name="globe-outline"></ion-icon>
-                                </div>
-                                <h3 class="h3">Conferences</h3>
-                            </div>
-
-                            <ol class="timeline-list">
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">MODEST 26: Modelling and Observing Dense Star Clusters</h4>
-                                    <span>ICISE</span>
-                                    <p class="timeline-text">
-                                        Quy Nhon, Vietnam (August 17-21, 2026)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Stellar-Mass Black Holes at the Nexus of Optical, X-ray, and Gravitational Wave Surveys</h4>
-                                    <span>Kavli Institute for Theoretical Physics</span>
-                                    <p class="timeline-text">
-                                        Santa Barbara, California, USA (November 3-December 4, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">The Lifecycle of Stellar Black Holes</h4>
-                                    <span>Kavli Institute for Theoretical Physics</span>
-                                    <p class="timeline-text">
-                                        Santa Barbara, California, USA (November 17-20, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">IAU Symposium 398/MODEST-25: Compact Stars and Binaries in Dense Star Clusters</h4>
-                                    <span>Seoul National University</span>
-                                    <p class="timeline-text">
-                                        Seoul, South Korea (June 15–20, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">MODEST-25SPZ: Advanced Simulations and Modeling in Astrophysics</h4>
-                                    <span>Academiehuis Zwolle</span>
-                                    <p class="timeline-text">
-                                        Zwolle, the Netherlands (May 19–23, 2025)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Challenges and future perspectives in gravitational- wave astronomy: O4 and beyond</h4>
-                                    <span>Lorentz Center</span>
-                                    <p class="timeline-text">
-                                        Leiden, the Netherlands (October 14–18, 2024)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">New ideas on the origin of black hole mergers</h4>
-                                    <span>Niels Bohr Institute</span>
-                                    <p class="timeline-text">
-                                        Copenhagen, Denmark (August 12–16, 2024)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Two in a million: The interplay between binaries and star clusters</h4>
-                                    <span>European Southern Observatory (ESO)</span>
-                                    <p class="timeline-text">
-                                        ESO Garching, Germany (September 11-15, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">MODEST-23: Star clusters in the post-pandemic era</h4>
-                                    <span>Northwestern University, CIERA</span>
-                                    <p class="timeline-text">
-                                        Evanston, USA (August 28-September 1, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">XV Scientific Meeting</h4>
-                                    <span>Spanish Astronomical Society (SEA)</span>
-                                    <p class="timeline-text">
-                                        Tenerife, Spain (September 5-9, 2022)
-                                    </p>
-                                </li>
-                                
-                                <button class="show-all-btn" data-toggle-timeline>
-                                    <ion-icon class="inline-icon" name="chevron-down-outline"></ion-icon>
-                                    Show all
-                                </button>
-                            </ol>
-                        </section>
-                    </li>
-
-                    <li class="project-item  active" data-filter-item data-category="schools">
-                        <section class="timeline">
-                            <div class="title-wrapper">
-                                <div class="icon-box">
-                                    <ion-icon name="pencil-outline"></ion-icon>
-                                </div>
-                                <h3 class="h3">Schools</h3>
-                            </div>
-
-                            <ol class="timeline-list">
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">AMUSE Spring School 2026</h4>
-                                    <span>Institute for Theoretical Astrophysics</span>
-                                    <p class="timeline-text">
-                                        Heidelberg, Germany (March 23-March 27, 2026)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Nordic Winter School on Gravitational Astrophysics</h4>
-                                    <span>Niels Bohr International Academy</span>
-                                    <p class="timeline-text">
-                                        Skeikampen, Norway (January 29-February 3, 2023)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Workshop on Gravitational Wave Modelling</h4>
-                                    <span>University of Barcelona</span>
-                                    <p class="timeline-text">
-                                        Barcelona, Spain (October 10-11, 2022)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Gravitational Wave Open Data Workshop</h4>
-                                    <span>University of Heidelberg</span>
-                                    <p class="timeline-text">
-                                        Heidelberg, Germany (Online) (May 23-25, 2022)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">N-Body Simulation Lecture</h4>
-                                    <span>University of Heidelberg</span>
-                                    <p class="timeline-text">
-                                        Heidelberg, Germany (Online) (September 27-29, 2021)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Summer School on Gravitational Wave Astrophysics</h4>
-                                    <span>Niels Bohr International Academy (NBIA)</span>
-                                    <p class="timeline-text">
-                                        Copenhagen, Denmark (Online due to COVID) (August 2-6, 2021)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">Summer School on Gravitational Waves 2021</h4>
-                                    <span>International School on AstroParticle Physics (ISAPP)</span>
-                                    <p class="timeline-text">
-                                        Paris, France (Online due to COVID) (June 7-17, 2021)
-                                    </p>
-                                </li>
-                                
-                                <li class="timeline-item">
-                                    <h4 class="h4 timeline-item-title">GWADW2021 Gravitational Wave Advanced Detector Workshop</h4>
-                                    <span>National Institute of Nuclear Physics (INFN)</span>
-                                    <p class="timeline-text">
-                                        Rome, Italy (Online due to COVID) (May 17-21, 2021)
-                                    </p>
-                                </li>
-                                
-                                <button class="show-all-btn" data-toggle-timeline>
-                                    <ion-icon class="inline-icon" name="chevron-down-outline"></ion-icon>
-                                    Show all
-                                </button>
-                            </ol>
-                        </section>
-                    </li>
-
-                </ul>
-
-            </section>
-
-        </article>
-
-
-        <!--
-          - #CONTACT
-        -->
-
-        <article class="contact" data-page="contact">
-
-            <header>
-                <h2 class="h2 article-title">Contact</h2>
-            </header>
-
-            <p class="about-text"> Reach me in Office 011 at Albert-Ueberle-Straße 3-5 or via e-mail at
-                <a href="mailto:daniel.marin@uni-heidelberg.de" class="contact-window-link" target="_blank"
-                   rel="noopener noreferrer">daniel.marin@uni-heidelberg.de</a>
+            <p class="note">Also co-author of
+17 refereed papers in the Gaia Collaboration and 27 refereed papers in the Virgo Collaboration.
             </p>
-            <section class="mapbox" data-mapbox>
-                <figure>
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2595.709407058267!2d8.691872476775849!3d49.41440086141741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4797c119f604d913%3A0xdec3e6bf9759029f!2sAlbert-Ueberle-Stra%C3%9Fe%203-5%2C%2069120%20Heidelberg!5e0!3m2!1sen!2sde!4v1777033536717!5m2!1sen!2sde"
-                            width="400" height="300" loading="lazy"></iframe>
-                </figure>
-            </section>
+        </section>
 
-            <!--            <section class="contact-form">-->
+        <section id="career">
+            <h2>Career</h2>
+            <div class="columns">
+                <div>
+                    <h3 class="sub">Positions</h3>
+                    <ol class="timeline">
+                        <li>
+                            <span class="when">2025–2028</span>
+                            <div>
+                                <p class="item-title">DFG Postdoctoral Fellow <span class="chip now">current</span></p>
+                                <p class="meta">Institute for Theoretical Astrophysics, University of Heidelberg · Heidelberg, Germany</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2021–2025</span>
+                            <div>
+                                <p class="item-title">FPI Predoctoral Fellow</p>
+                                <p class="meta">Institute of Cosmos Sciences, University of Barcelona · Barcelona, Spain</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2019–2021</span>
+                            <div>
+                                <p class="item-title"><em>Gaia</em> DPAC Postgraduate Researcher</p>
+                                <p class="meta">Technological Unit, Institute of Cosmos Sciences, University of Barcelona · Barcelona, Spain</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div>
+                    <h3 class="sub">Education</h3>
+                    <ol class="timeline">
+                        <li>
+                            <span class="when">2021–2025</span>
+                            <div>
+                                <p class="item-title"><a href="https://www.tdx.cat/bitstream/handle/10803/696473/DMP_PhD_THESIS.pdf" rel="noopener">PhD Cum Laude in Astronomy and Astrophysics</a></p>
+                                <p class="meta">Institute of Cosmos Sciences, University of Barcelona</p>
+                                <ul class="details">
+<li>Thesis title: Black hole dynamics in star clusters: Eccentric mergers and star-black hole binaries</li><li>Grade: Excellent Cum Laude (maximum possible grade)</li><li>Advisor: Prof. Mark Gieles</li>                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2019–2020</span>
+                            <div>
+                                <p class="item-title">Master in Astrophysics, Particle Physics and Cosmology</p>
+                                <p class="meta">University of Barcelona</p>
+                                <ul class="details">
+<li>Master's thesis title: Event horizon in a compact binary coalescence</li><li>Advisor: Prof. Roberto Emparan</li>                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2015–2019</span>
+                            <div>
+                                <p class="item-title">Bachelor in Physics</p>
+                                <p class="meta">University of Barcelona · NTNU Norwegian University of Science and Technology (2018)</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
 
-            <!--                <h3 class="h3 form-title">Contact Form</h3>-->
+        <section id="talks">
+            <h2>Talks &amp; posters <small>17</small></h2>
+                        <ol class="timeline">
+                <li>
+                    <span class="when">Oct 2026</span>
+                    <div>
+                        <p class="item-title">Black holes in star clusters: Gravitational waves, dormant binaries, and black hole growth</p>
+                        <p class="meta"><span class="chip badge">Invited colloquium</span> Department of Physics and Astronomy Colloquium · Texas Technical University, Lubbock, Texas, USA</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Aug 2026</span>
+                    <div>
+                        <p class="item-title">Bridging binary stellar evolution and cluster dynamics: modelling the formation of Gaia BHs with PeTar + SEVN</p>
+                        <p class="meta"><span class="chip">Contributed talk</span> MODEST 26: Modelling and Observing Dense Star Clusters · ICISE, Quy Nhon, Vietnam</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Aug 2026</span>
+                    <div>
+                        <p class="item-title">Intermediate-mass black holes in Milky Way globular clusters: theoretical expectations from growth modelling</p>
+                        <p class="meta"><span class="chip">Poster</span> MODEST 26: Modelling and Observing Dense Star Clusters · ICISE, Quy Nhon, Vietnam</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Dec 2025</span>
+                    <div>
+                        <p class="item-title">The dynamical origin of Gaia BH3</p>
+                        <p class="meta"><span class="chip badge">Invited seminar</span> MPIA Galaxy Coffee · Max Planck Institute for Astronomy, Heidelberg, Germany</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Dec 2025</span>
+                    <div>
+                        <p class="item-title">The dynamical origin of Gaia BH3</p>
+                        <p class="meta"><span class="chip">Seminar</span> STRAND Theory Meeting · University of California San Diego, San Diego, USA (online due to transportation issues)</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Nov 2025</span>
+                    <div>
+                        <p class="item-title"><a href="https://online.kitp.ucsb.edu/online/stellarbh-c25/marinpina/" rel="noopener">The formation of Gaia BH3</a></p>
+                        <p class="meta"><span class="chip">Contributed talk</span> The Lifecycle of Stellar Black Holes · Kavli Institute for Theoretical Physics, Santa Barbara, USA</p>
+                    </div>
+                </li>
+            </ol>
+            <details class="fold">
+                <summary><span class="closed">Show 11 earlier talks and posters</span><span class="opened">Hide earlier talks and posters</span></summary>
+                <ol class="timeline">
+                <li>
+                    <span class="when">Jun 2025</span>
+                    <div>
+                        <p class="item-title">The dynamical origin of Gaia BH3</p>
+                        <p class="meta"><span class="chip">Contributed talk</span> IAU Symposium 398/MODEST-25: Compact Stars and Binaries in Dense Star Clusters · Seoul National University, Seoul, South Korea</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">May 2025</span>
+                    <div>
+                        <p class="item-title">The dynamical origin of Gaia BH3</p>
+                        <p class="meta"><span class="chip">Contributed talk</span> MODEST-25SPZ: Advanced Simulations and Modeling in Astrophysics · Academiehuis Zwolle, Zwolle, the Netherlands</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jan 2025</span>
+                    <div>
+                        <p class="item-title">Interactions among binary black holes in star clusters</p>
+                        <p class="meta"><span class="chip badge">Invited seminar</span> Cardiff Astro Seminar series · Cardiff University, Cardiff, United Kingdom</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Aug 2024</span>
+                    <div>
+                        <p class="item-title">BBH-BBH interactions: eccentric gravitational wave captures and triple formation</p>
+                        <p class="meta"><span class="chip">Contributed talk</span> New ideas on the origin of black hole mergers · Niels Bohr International Academy, Copenhagen, Denmark</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Oct 2023</span>
+                    <div>
+                        <p class="item-title">Where do gravitational waves with non-negligible eccentricity come from?</p>
+                        <p class="meta"><span class="chip">Contributed talk</span> Cross-Collserola PhD Meeting in Astrophysics, Cosmology and Particles 2023 · Institute of Cosmos Sciences, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Sep 2023</span>
+                    <div>
+                        <p class="item-title">Dynamical BBH formation and disruption: implications for gravitational waves</p>
+                        <p class="meta"><span class="chip">Poster</span> Two in a million: The interplay between binaries and star clusters · European Southern Observatory (ESO), ESO Garching, Germany</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Aug 2023</span>
+                    <div>
+                        <p class="item-title">Dynamical BBH formation and disruption: Implications for gravitational waves</p>
+                        <p class="meta"><span class="chip">Contributed talk</span> MODEST-23: Star clusters in the post-pandemic era · Northwestern University, CIERA, Evanston, USA</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jan 2023</span>
+                    <div>
+                        <p class="item-title">The demographics of dynamically-formed BBHs in star clusters</p>
+                        <p class="meta"><span class="chip">Contributed talk</span> Nordic Winter School on Gravitational Astrophysics · Niels Bohr International Academy, Skeikampen, Norway</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Sep 2022</span>
+                    <div>
+                        <p class="item-title">The demographics of dynamically-formed BBHs in star clusters</p>
+                        <p class="meta"><span class="chip">Poster</span> SEA XV Scientific Meeting · Spanish Astronomical Society, La Laguna, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jun 2022</span>
+                    <div>
+                        <p class="item-title">Black hole mergers from star clusters</p>
+                        <p class="meta"><span class="chip">Contributed talk</span> IEEC Forum · Institute of Space Studies of Catalonia, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Feb 2022</span>
+                    <div>
+                        <p class="item-title">Black hole mergers from star clusters</p>
+                        <p class="meta"><span class="chip badge">Invited talk</span> ICCUB Winter Meeting · Institute of Cosmos Sciences, Barcelona, Spain</p>
+                    </div>
+                </li>
+                </ol>
+            </details>
 
-            <!--                <form action="#" class="form" data-form>-->
+        </section>
 
-            <!--                    <div class="input-wrapper">-->
-            <!--                        <input type="text" name="fullname" class="form-input" placeholder="Full name" required-->
-            <!--                               data-form-input>-->
+        <section id="teaching">
+            <h2>Teaching &amp; advising</h2>
+            <ol class="timeline">
+                <li>
+                    <span class="when">2023–2024</span>
+                    <div>
+                        <p class="item-title">Coadvising Master student Bruno Rando Forastier</p>
+                        <p class="meta">Universitat de Barcelona</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2024–2025</span>
+                    <div>
+                        <p class="item-title">Coadvising Bachelor student Clàudia Garcia Diago</p>
+                        <p class="meta">Universitat de Barcelona</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2024–2025</span>
+                    <div>
+                        <p class="item-title">Algebra and lineal geometry</p>
+                        <p class="meta">Teaching assistant (12 h) · Universitat de Barcelona</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2023–2024</span>
+                    <div>
+                        <p class="item-title">Algebra and lineal geometry</p>
+                        <p class="meta">Teaching assistant (12 h) · Universitat de Barcelona</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2022–2023</span>
+                    <div>
+                        <p class="item-title">Algebra and lineal geometry</p>
+                        <p class="meta">Teaching assistant (30 h) · Universitat de Barcelona</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">2021–2022</span>
+                    <div>
+                        <p class="item-title">Calculus I</p>
+                        <p class="meta">Teaching assistant (15 h) · Universitat de Barcelona</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
 
-            <!--                        <input type="email" name="email" class="form-input" placeholder="Email address" required-->
-            <!--                               data-form-input>-->
-            <!--                    </div>-->
+        <section id="awards">
+            <h2>Awards &amp; grants</h2>
+            <div class="columns">
+                <div>
+                    <h3 class="sub">Awards and honours</h3>
+                    <ol class="timeline">
+                        <li>
+                            <span class="when">2025</span>
+                            <div>
+                                <p class="item-title">PhD Thesis Cum Laude</p>
+                                <p class="meta"><i>Black hole dynamics in star clusters: Eccentric mergers and star-black hole binaries</i> · University of Barcelona</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2023</span>
+                            <div>
+                                <p class="item-title">Best Poster Presentation</p>
+                                <p class="meta"><i>Two in a million: The interplay between binaries and star clusters</i> · ESO Garching, Germany</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2020</span>
+                            <div>
+                                <p class="item-title">Best Master's Thesis</p>
+                                <p class="meta"><i>Event horizon in a compact binary coalescence</i> · University of Barcelona</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div>
+                    <h3 class="sub">Grants</h3>
+                    <ol class="timeline">
+                        <li>
+                            <span class="when">2021–2025</span>
+                            <div>
+                                <p class="item-title">FPI predoctoral grant <span class="amount">~ 100 000€</span></p>
+                                <p class="meta">Spanish ministry of Education and Professional Formation</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">Summer 2019</span>
+                            <div>
+                                <p class="item-title">Summer research contract <span class="amount">~ 1000€</span></p>
+                                <p class="meta">Institute of Space Studies of Catalonia (IEEC)</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2019</span>
+                            <div>
+                                <p class="item-title">Collaboration grant <span class="amount">2000€</span></p>
+                                <p class="meta">Spanish ministry of Education and Professional Formation</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2019</span>
+                            <div>
+                                <p class="item-title">Erasmus+ <span class="amount">~ 1000€</span></p>
+                                <p class="meta">European Commission</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
 
-            <!--                    <textarea name="message" class="form-input" placeholder="Your Message" required-->
-            <!--                              data-form-input></textarea>-->
+        <section id="service">
+            <h2>Service &amp; skills</h2>
+            <div class="columns">
+                <div>
+                    <h3 class="sub">Scientific service</h3>
+                    <ol class="timeline">
+                        <li>
+                            <span class="when"></span>
+                            <div>
+                                <p class="item-title">Journal referee</p>
+                                <ul class="details">
+<li>Refereed for Astronomy and Astrophysics</li><li>Refereed for Astrophysics and Space Science</li><li>Refereed for Physical Review D</li>                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2026</span>
+                            <div>
+                                <p class="item-title">Local organising committee</p>
+<p class="meta">Institute for Theoretical Astrophysics</p>                                <ul class="details">
+<li>Member of the LOC for the conference “AMUSE Spring School 2026”</li>                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2024</span>
+                            <div>
+                                <p class="item-title">Scientific organising committee</p>
+<p class="meta">Institute of Space Sciences</p>                                <ul class="details">
+<li>Member of the SOC for the conference “Cross-Collserola PhD Meeting in Astrophysics, Cosmology and Particles 2024”</li>                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2022–2025</span>
+                            <div>
+                                <p class="item-title">PhD representative</p>
+<p class="meta">University of Barcelona</p>                                <ul class="details">
+<li>I contributed to set up a transversal predoctoral community in my local institution (~70 PhD students), and acted as a ‘PhD representative’</li><li>Our goal was to establish a network for informal collaboration, enhance our transversal skills and knowledge and create a safe space to fight against any and all forms of harassment.</li><li>My role as a PhD representative was to organise regular workshops on transversal skills such as public speaking, outreach tips and tricks, Git courses for first-years and career in astronomy.</li>                                </ul>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div>
+                    <h3 class="sub">Skills</h3>
+                    <dl class="skills">
+                        <dt>Languages</dt>
+                        <dd>English (C2), Spanish (Native), Catalan (Native), Japanese (B1), Chinese (B1)</dd>
+                        <dt>Programming</dt>
+                        <dd><code>Python</code>, <code>Mathematica</code>, <code>Bash</code>, <code>Java</code>, <code>Fortran</code>, <code>C/C++</code></dd>
+                        <dt>Specific software</dt>
+                        <dd><code>PeTar</code>, <code>NBODY6++</code>, <code>Tsunami</code>, <code>clusterBHBdynamics</code></dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
 
-            <!--                    <button class="form-btn" type="submit" disabled data-form-btn>-->
-            <!--                        <ion-icon name="paper-plane"></ion-icon>-->
-            <!--                        <span>Send Message</span>-->
-            <!--                    </button>-->
+        <section id="outreach">
+            <h2>Outreach <small>20</small></h2>
+                        <ol class="timeline">
+                <li>
+                    <span class="when">Dec 2026</span>
+                    <div>
+                        <p class="item-title"><a href="https://www.nature.com/articles/d41586-026-03929-9" rel="noopener">Most detailed Milky Way map yet reveals hidden black holes and host of new planets</a></p>
+                        <p class="meta">Contributed to a press release for Nature · Nature, Online</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Apr 2026</span>
+                    <div>
+                        <p class="item-title"><a href="https://www.girls-day.de/.oO/Show/universitaet-heidelberg/a-dance-of-stars-and-black-holes-in-english-only-klasse-10-13" rel="noopener">A dance of stars and black holes</a></p>
+                        <p class="meta">Outreach activity for girls · Girl's day – Heidelberg Universität, Heidelberg, Germany</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Sep 2025</span>
+                    <div>
+                        <p class="item-title"><a href="https://dcc.ligo.org/G2501925" rel="noopener">Espectrografia de forats negres i validacions de relativitat general amb GW250114</a></p>
+                        <p class="meta">LVK Outreach translation (to Catalan) · LVK Collaboration, Online</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">May 2025</span>
+                    <div>
+                        <p class="item-title">Passeig virtual per la galàxia</p>
+                        <p class="meta">Outreach activity for kids · Centre cívic Vil·la Urània, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">May 2025</span>
+                    <div>
+                        <p class="item-title">Passeig virtual per la galàxia</p>
+                        <p class="meta">Outreach activity for kids · Centre cívic Vil·la Urània, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Apr 2025</span>
+                    <div>
+                        <p class="item-title"><a href="https://www.instagram.com/p/DJBgxxwt9X-/" rel="noopener">Interview #MotorDeLaRecerca</a></p>
+                        <p class="meta">Instagram interview · @ubdivulga, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Apr 2025</span>
+                    <div>
+                        <p class="item-title">Universitat de l'Experiència – L'Univers com un tot: L'univers en contínua expansió I, II, III</p>
+                        <p class="meta">Outreach lecture series for senior citizens (6h) · Universitat de Barcelona, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Feb 2025</span>
+                    <div>
+                        <p class="item-title"><a href="https://www.3cat.cat/3cat/desfilada-de-set-planetes-un-fenomen-astronomic-excepcional/video/6328017/" rel="noopener">Telenotícies - Gran alineament dels planetes</a></p>
+                        <p class="meta">TV interview · TV3 - National Catalan TV, Barcelona, Spain</p>
+                    </div>
+                </li>
+            </ol>
+            <details class="fold">
+                <summary><span class="closed">Show 12 earlier activities</span><span class="opened">Hide earlier activities</span></summary>
+                <ol class="timeline">
+                <li>
+                    <span class="when">Apr 2024</span>
+                    <div>
+                        <p class="item-title">Universitat de l'Experiència – L'Univers com un tot: L'univers en contínua expansió I, II, III</p>
+                        <p class="meta">Outreach lecture series for senior citizens (6h) · Universitat de Barcelona, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jan 2024</span>
+                    <div>
+                        <p class="item-title">Experiments de Física 2024</p>
+                        <p class="meta">Outreach lecture for high school students (8h) · Universitat de Barcelona, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Sep 2023</span>
+                    <div>
+                        <p class="item-title">L’Univers és ple de colors: l’astrofísica a través de múltiples mirades</p>
+                        <p class="meta">Outreach lecture series · Biblioteca Gabriel García Márquez, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Apr 2023</span>
+                    <div>
+                        <p class="item-title">Il·luminem els forats negres: iniciació a l'astrofísica i la gravitació</p>
+                        <p class="meta">Outreach lecture series (12h) · Centre Cívic Casa Golferichs, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Feb 2023</span>
+                    <div>
+                        <p class="item-title">Constel·lacions en 3D</p>
+                        <p class="meta">Outreach activity for kids · Biblioteca Municipal de Bellavista, Les Franqueses del Vallès, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Feb 2023</span>
+                    <div>
+                        <p class="item-title">Forats negres amb Dani Marín</p>
+                        <p class="meta">Radio interview · La Caravana de Ràdio Estel, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jan 2023</span>
+                    <div>
+                        <p class="item-title">Experiments de Física 2023</p>
+                        <p class="meta">Outreach lecture for high school students (8h) · Universitat de Barcelona, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Nov 2022</span>
+                    <div>
+                        <p class="item-title">Apadrina un doctorand Roast Battle (Encontres tercer cicle)</p>
+                        <p class="meta">Outreach lecture for undergraduate students · Universitat de Barcelona, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">May 2022</span>
+                    <div>
+                        <p class="item-title">Constel·lacions en 3D</p>
+                        <p class="meta">Outreach activity for kids · 15a festa de la ciència, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Apr 2022</span>
+                    <div>
+                        <p class="item-title">Il·luminem els forats negres: iniciació a l'astrofísica i la gravitació</p>
+                        <p class="meta">Outreach lecture series (12h) · Centre Cívic Casa Golferichs, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jun 2022</span>
+                    <div>
+                        <p class="item-title">Mirem la lluna des de la plaça de la palmera</p>
+                        <p class="meta">Astronomical observation · Pla d’Acció Comunitària de la Verneda i la Pau – Associació ÀGORA, Institut de Ciències del Cosmos de la Universitat de Barcelona, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jun 2022</span>
+                    <div>
+                        <p class="item-title">Desenvolupament de la carrera professional</p>
+                        <p class="meta">Round table · IEEC Forum 2022, Barcelona, Spain</p>
+                    </div>
+                </li>
+                </ol>
+            </details>
 
-            <!--                </form>-->
+        </section>
 
-            <!--            </section>-->
+        <section id="meetings">
+            <h2>Conferences &amp; schools <small>18</small></h2>
+                        <ol class="timeline">
+                <li>
+                    <span class="when">Aug 2026</span>
+                    <div>
+                        <p class="item-title"><a href="https://www.icisequynhon.com/conferences/2026/modest2026" rel="noopener">MODEST 26: Modelling and Observing Dense Star Clusters</a></p>
+                        <p class="meta"><span class="chip">Conference</span> ICISE, Quy Nhon, Vietnam</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Mar 2026</span>
+                    <div>
+                        <p class="item-title"><a href="https://indico.strw.leidenuniv.nl/event/5/overview" rel="noopener">AMUSE Spring School 2026</a></p>
+                        <p class="meta"><span class="chip">School</span> Institute for Theoretical Astrophysics, Heidelberg, Germany</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Nov 2025</span>
+                    <div>
+                        <p class="item-title">Stellar-Mass Black Holes at the Nexus of Optical, X-ray, and Gravitational Wave Surveys</p>
+                        <p class="meta"><span class="chip">Conference</span> Kavli Institute for Theoretical Physics, Santa Barbara, California, USA</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Nov 2025</span>
+                    <div>
+                        <p class="item-title">The Lifecycle of Stellar Black Holes</p>
+                        <p class="meta"><span class="chip">Conference</span> Kavli Institute for Theoretical Physics, Santa Barbara, California, USA</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jun 2025</span>
+                    <div>
+                        <p class="item-title">IAU Symposium 398/MODEST-25: Compact Stars and Binaries in Dense Star Clusters</p>
+                        <p class="meta"><span class="chip">Conference</span> Seoul National University, Seoul, South Korea</p>
+                    </div>
+                </li>
+            </ol>
+            <details class="fold">
+                <summary><span class="closed">Show 13 earlier conferences and schools</span><span class="opened">Hide earlier conferences and schools</span></summary>
+                <ol class="timeline">
+                <li>
+                    <span class="when">May 2025</span>
+                    <div>
+                        <p class="item-title">MODEST-25SPZ: Advanced Simulations and Modeling in Astrophysics</p>
+                        <p class="meta"><span class="chip">Conference</span> Academiehuis Zwolle, Zwolle, the Netherlands</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Oct 2024</span>
+                    <div>
+                        <p class="item-title">Challenges and future perspectives in gravitational- wave astronomy: O4 and beyond</p>
+                        <p class="meta"><span class="chip">Conference</span> Lorentz Center, Leiden, the Netherlands</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Aug 2024</span>
+                    <div>
+                        <p class="item-title">New ideas on the origin of black hole mergers</p>
+                        <p class="meta"><span class="chip">Conference</span> Niels Bohr Institute, Copenhagen, Denmark</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Sep 2023</span>
+                    <div>
+                        <p class="item-title">Two in a million: The interplay between binaries and star clusters</p>
+                        <p class="meta"><span class="chip">Conference</span> European Southern Observatory (ESO), ESO Garching, Germany</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Aug 2023</span>
+                    <div>
+                        <p class="item-title">MODEST-23: Star clusters in the post-pandemic era</p>
+                        <p class="meta"><span class="chip">Conference</span> Northwestern University, CIERA, Evanston, USA</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jan 2023</span>
+                    <div>
+                        <p class="item-title">Nordic Winter School on Gravitational Astrophysics</p>
+                        <p class="meta"><span class="chip">School</span> Niels Bohr International Academy, Skeikampen, Norway</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Oct 2022</span>
+                    <div>
+                        <p class="item-title">Workshop on Gravitational Wave Modelling</p>
+                        <p class="meta"><span class="chip">School</span> University of Barcelona, Barcelona, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Sep 2022</span>
+                    <div>
+                        <p class="item-title">XV Scientific Meeting</p>
+                        <p class="meta"><span class="chip">Conference</span> Spanish Astronomical Society (SEA), Tenerife, Spain</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">May 2022</span>
+                    <div>
+                        <p class="item-title">Gravitational Wave Open Data Workshop</p>
+                        <p class="meta"><span class="chip">School</span> University of Heidelberg, Heidelberg, Germany (Online)</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Sep 2021</span>
+                    <div>
+                        <p class="item-title">N-Body Simulation Lecture</p>
+                        <p class="meta"><span class="chip">School</span> University of Heidelberg, Heidelberg, Germany (Online)</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Aug 2021</span>
+                    <div>
+                        <p class="item-title">Summer School on Gravitational Wave Astrophysics</p>
+                        <p class="meta"><span class="chip">School</span> Niels Bohr International Academy (NBIA), Copenhagen, Denmark (Online due to COVID)</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">Jun 2021</span>
+                    <div>
+                        <p class="item-title">Summer School on Gravitational Waves 2021</p>
+                        <p class="meta"><span class="chip">School</span> International School on AstroParticle Physics (ISAPP), Paris, France (Online due to COVID)</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="when">May 2021</span>
+                    <div>
+                        <p class="item-title">GWADW2021 Gravitational Wave Advanced Detector Workshop</p>
+                        <p class="meta"><span class="chip">School</span> National Institute of Nuclear Physics (INFN), Rome, Italy (Online due to COVID)</p>
+                    </div>
+                </li>
+                </ol>
+            </details>
 
-        </article>
+        </section>
 
-    </div>
+        <footer>
+            Generated from the LaTeX CV · last updated December 2026
+        </footer>
+    </main>
+</div>
 
-</main>
-
-
-<!--
-  - custom js link
--->
-<script src="./assets/js/script.js"></script>
-
-<!--
-  - ionicon link
--->
-<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+<script src="./assets/js/site.js" defer></script>
 </body>
-
 </html>
