@@ -260,7 +260,8 @@ footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line)
     .nav a.on { box-shadow: inset 0 -2px 0 var(--accent); }
     main { order: 5; padding: 32px 20px 48px; }
     h2 { font-size: 23px; }
-    .topics { grid-template-columns: minmax(0, 1fr); }
+    .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .topics li { padding: 12px; }
     .card { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 14px; }
     .card .year { grid-row: 1; justify-self: start; }
     .timeline > li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
